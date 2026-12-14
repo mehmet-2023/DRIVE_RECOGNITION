@@ -8,7 +8,7 @@ font = "sans serif"
 
 [client]
 toolbarMode = "minimal"
-showErrorDetails = "type"
+showErrorDetails = "none"
 
 [server]
 maxUploadSize = 50
